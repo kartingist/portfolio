@@ -1,0 +1,17 @@
+МЕТОД: POST
+URL: https://jsonplaceholder.typicode.com/users
+ЗАГОЛОВКИ:
+{
+  "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) QA-Automation-Portfolio/1.0",
+  "Accept-Encoding": "gzip, deflate, br, zstd",
+  "Accept": "application/json",
+  "Connection": "close",
+  "Content-Type": "application/json; charset=UTF-8",
+  "Content-Length": "260"
+}
+
+ТЕЛО ЗАПРОСА:
+{"name": "\u041a\u0438\u0440\u0438\u043b\u043b \u0424\u0435\u043e\u0434\u043e\u0441\u044c\u0435\u0432\u0438\u0447 \u0412\u043e\u043b\u043a\u043e\u0432", "username": "eleonora2022", "email": "egor1976@example.net", "phone": "+77614493274", "website": "ooo.net"}
+
+ВОСПРОИЗВЕДЕНИЕ (cURL):
+curl -H 'User-Agent: Mozilla/5.0 (X11; Linux x86_64) QA-Automation-Portfolio/1.0' -H 'Accept-Encoding: gzip, deflate, br, zstd' -H 'Accept: application/json' -H 'Connection: close' -H 'Content-Type: application/json; charset=UTF-8' -H 'Content-Length: 260' -d '{"name": "\u041a\u0438\u0440\u0438\u043b\u043b \u0424\u0435\u043e\u0434\u043e\u0441\u044c\u0435\u0432\u0438\u0447 \u0412\u043e\u043b\u043a\u043e\u0432", "username": "eleonora2022", "email": "egor1976@example.net", "phone": "+77614493274", "website": "ooo.net"}' https://jsonplaceholder.typicode.com/users

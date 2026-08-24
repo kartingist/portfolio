@@ -1,0 +1,75 @@
+STATUS CODE: 200
+ELAPSED: 0.222s
+HEADERS: {
+  "Date": "Mon, 24 Aug 2026 01:04:12 GMT",
+  "Content-Type": "application/json; charset=utf-8",
+  "Transfer-Encoding": "chunked",
+  "Connection": "close",
+  "access-control-allow-credentials": "true",
+  "etag": "W/\"33c-lwPNtw8WlvLafGnp0tVSfe5pVYk\"",
+  "strict-transport-security": "max-age=15552000; includeSubDomains",
+  "vary": "Origin, Accept-Encoding",
+  "x-content-type-options": "nosniff",
+  "x-dns-prefetch-control": "off",
+  "x-download-options": "noopen",
+  "x-frame-options": "SAMEORIGIN",
+  "x-ratelimit-limit": "100",
+  "x-ratelimit-remaining": "97",
+  "x-ratelimit-reset": "1787533454",
+  "x-xss-protection": "1; mode=block",
+  "cf-cache-status": "DYNAMIC",
+  "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+  "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=g3rP9A5lQPznsb8UtaVsJaWOIoXfPRvVrq5f%2FcVQ0cSJbq1DaqgfBtujJpFFj1W3CJb%2F713g0XEBHxSVMwQPwfmdAnrvQQDKbmLd3BvBOWEhNmeL2nlYueCBpNVDNyN0\"}]}",
+  "Content-Encoding": "zstd",
+  "Server": "cloudflare",
+  "CF-RAY": "a2fe710e8d22dbb1-FRA"
+}
+
+BODY:
+{
+  "carts": [
+    {
+      "id": 5,
+      "products": [
+        {
+          "id": 161,
+          "title": "Samsung Galaxy Tab White",
+          "price": 349.99,
+          "quantity": 4,
+          "total": 1399.96,
+          "discountPercentage": 18.2,
+          "discountedTotal": 1145.17,
+          "thumbnail": "https://cdn.dummyjson.com/product-images/tablets/samsung-galaxy-tab-white/thumbnail.webp"
+        },
+        {
+          "id": 39,
+          "title": "Soft Drinks",
+          "price": 1.99,
+          "quantity": 4,
+          "total": 7.96,
+          "discountPercentage": 17.48,
+          "discountedTotal": 6.57,
+          "thumbnail": "https://cdn.dummyjson.com/product-images/groceries/soft-drinks/thumbnail.webp"
+        },
+        {
+          "id": 3,
+          "title": "Powder Canister",
+          "price": 14.99,
+          "quantity": 4,
+          "total": 59.96,
+          "discountPercentage": 9.84,
+          "discountedTotal": 54.06,
+          "thumbnail": "https://cdn.dummyjson.com/product-images/beauty/powder-canister/thumbnail.webp"
+        }
+      ],
+      "total": 1467.88,
+      "discountedTotal": 1205.8,
+      "userId": 5,
+      "totalProducts": 3,
+      "totalQuantity": 12
+    }
+  ],
+  "total": 1,
+  "skip": 0,
+  "limit": 1
+}

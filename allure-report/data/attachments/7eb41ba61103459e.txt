@@ -1,0 +1,16 @@
+METHOD: POST
+URL: https://restful-booker.herokuapp.com/booking
+HEADERS: {
+  "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) QA-Automation-Portfolio/1.0",
+  "Accept-Encoding": "gzip, deflate, br, zstd",
+  "Accept": "application/json",
+  "Connection": "close",
+  "Content-Type": "application/json",
+  "Content-Length": "300"
+}
+
+BODY:
+{"firstname": "\u0422\u0435\u0441\u0442\u0418\u043c\u044fChristopher", "lastname": "\u0422\u0435\u0441\u0442\u0424\u0430\u043c\u0438\u043b\u0438\u044fCollins", "totalprice": 1109, "depositpaid": true, "bookingdates": {"checkin": "2026-09-10", "checkout": "2026-09-15"}, "additionalneeds": "Sea View"}
+
+CURL:
+curl -H 'User-Agent: Mozilla/5.0 (X11; Linux x86_64) QA-Automation-Portfolio/1.0' -H 'Accept-Encoding: gzip, deflate, br, zstd' -H 'Accept: application/json' -H 'Connection: close' -H 'Content-Type: application/json' -H 'Content-Length: 300' -d '{"firstname": "\u0422\u0435\u0441\u0442\u0418\u043c\u044fChristopher", "lastname": "\u0422\u0435\u0441\u0442\u0424\u0430\u043c\u0438\u043b\u0438\u044fCollins", "totalprice": 1109, "depositpaid": true, "bookingdates": {"checkin": "2026-09-10", "checkout": "2026-09-15"}, "additionalneeds": "Sea View"}' https://restful-booker.herokuapp.com/booking

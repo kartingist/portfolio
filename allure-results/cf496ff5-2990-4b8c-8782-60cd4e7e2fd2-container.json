@@ -1,0 +1,1 @@
+{"uuid": "3185e965-af4f-4153-a8dd-e31f23a516c0", "children": ["e26f9731-3c3f-4944-8e7f-9a7a867ac2b3"], "befores": [{"name": "selenium_checkout_page", "status": "passed", "start": 1787534822879, "stop": 1787534822879}], "afters": [{"name": "selenium_checkout_page::<lambda>", "start": 1787534824326}], "start": 1787534822879, "stop": 1787534824326}

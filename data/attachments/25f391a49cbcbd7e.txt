@@ -1,0 +1,8 @@
+INFO     backend.api_clients.base_client:base_client.py:95 Отправка запроса [POST] по адресу: https://restful-booker.herokuapp.com/booking
+INFO     backend.api_clients.base_client:base_client.py:109 Получен ответ со статусом: 200 для [POST] https://restful-booker.herokuapp.com/booking
+INFO     backend.conftest:conftest.py:53 Создано тестовое бронирование #3047
+INFO     backend.api_clients.base_client:base_client.py:95 Отправка запроса [DELETE] по адресу: https://restful-booker.herokuapp.com/booking/3047
+INFO     backend.api_clients.base_client:base_client.py:109 Получен ответ со статусом: 403 для [DELETE] https://restful-booker.herokuapp.com/booking/3047
+INFO     backend.api_clients.base_client:base_client.py:95 Отправка запроса [DELETE] по адресу: https://restful-booker.herokuapp.com/booking/3047
+INFO     backend.api_clients.base_client:base_client.py:109 Получен ответ со статусом: 201 для [DELETE] https://restful-booker.herokuapp.com/booking/3047
+INFO     backend.conftest:conftest.py:60 Удалено тестовое бронирование #3047 со статусом 201

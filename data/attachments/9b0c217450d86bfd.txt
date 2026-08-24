@@ -1,0 +1,32 @@
+СТАТУС-КОД: 404
+ВРЕМЯ ОТКЛИКА: 0.163с
+ЗАГОЛОВКИ ОТВЕТА:
+{
+  "Date": "Mon, 24 Aug 2026 01:26:57 GMT",
+  "Content-Type": "application/json; charset=utf-8",
+  "Content-Length": "2",
+  "Connection": "close",
+  "access-control-allow-credentials": "true",
+  "Cache-Control": "max-age=43200",
+  "etag": "W/\"2-vyGp6PvFo4RvsFtPoIWeCReyIC8\"",
+  "expires": "-1",
+  "nel": "{\"report_to\":\"heroku-nel\",\"response_headers\":[\"Via\"],\"max_age\":3600,\"success_fraction\":0.01,\"failure_fraction\":0.1}",
+  "pragma": "no-cache",
+  "report-to": "{\"group\":\"heroku-nel\",\"endpoints\":[{\"url\":\"https://nel.heroku.com/reports?s=jamV47j%2F3sOFx2eUvwOp0o1cMMYI8Fy6HPZJgedbh1s%3D\\u0026sid=e11707d5-02a7-43ef-b45e-2cf4d2036f7d\\u0026ts=1787531598\"}],\"max_age\":3600}",
+  "reporting-endpoints": "heroku-nel=\"https://nel.heroku.com/reports?s=jamV47j%2F3sOFx2eUvwOp0o1cMMYI8Fy6HPZJgedbh1s%3D&sid=e11707d5-02a7-43ef-b45e-2cf4d2036f7d&ts=1787531598\"",
+  "Server": "cloudflare",
+  "vary": "Origin, Accept-Encoding",
+  "via": "2.0 heroku-router",
+  "x-content-type-options": "nosniff",
+  "x-powered-by": "Express",
+  "x-ratelimit-limit": "1000",
+  "x-ratelimit-remaining": "999",
+  "x-ratelimit-reset": "1787531652",
+  "Age": "3218",
+  "cf-cache-status": "HIT",
+  "CF-RAY": "a2fe9261bbe6dc47-ARN",
+  "alt-svc": "h3=\":443\"; ma=86400"
+}
+
+ТЕЛО ОТВЕТА:
+{}

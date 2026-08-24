@@ -1,0 +1,16 @@
+METHOD: GET
+URL: https://dummyjson.com/products?limit=5&skip=0
+HEADERS: {
+  "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) QA-Automation-Portfolio/1.0",
+  "Accept-Encoding": "gzip, deflate, br, zstd",
+  "Accept": "application/json",
+  "Connection": "close",
+  "Content-Type": "application/json",
+  "Cookie": "accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MSwidXNlcm5hbWUiOiJlbWlseXMiLCJlbWFpbCI6ImVtaWx5LmpvaG5zb25AeC5kdW1teWpzb24uY29tIiwiZmlyc3ROYW1lIjoiRW1pbHkiLCJsYXN0TmFtZSI6IkpvaG5zb24iLCJnZW5kZXIiOiJmZW1hbGUiLCJpbWFnZSI6Imh0dHBzOi8vZHVtbXlqc29uLmNvbS9pY29uL2VtaWx5cy8xMjgiLCJpYXQiOjE3ODc1MzM0NTMsImV4cCI6MTc4NzUzNzA1M30.X-dJooACnhkPTEUs1NrzZ1slJIi0Izdadi5tTa5cRWE; refreshToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MSwidXNlcm5hbWUiOiJlbWlseXMiLCJlbWFpbCI6ImVtaWx5LmpvaG5zb25AeC5kdW1teWpzb24uY29tIiwiZmlyc3ROYW1lIjoiRW1pbHkiLCJsYXN0TmFtZSI6IkpvaG5zb24iLCJnZW5kZXIiOiJmZW1hbGUiLCJpbWFnZSI6Imh0dHBzOi8vZHVtbXlqc29uLmNvbS9pY29uL2VtaWx5cy8xMjgiLCJpYXQiOjE3ODc1MzM0NTMsImV4cCI6MTc5MDEyNTQ1M30.8oSYCQwXvYJLy1BkhKNlI_IVNshiym6CzApMYB5JRUY"
+}
+
+BODY:
+
+
+CURL:
+curl -H 'User-Agent: Mozilla/5.0 (X11; Linux x86_64) QA-Automation-Portfolio/1.0' -H 'Accept-Encoding: gzip, deflate, br, zstd' -H 'Accept: application/json' -H 'Connection: close' -H 'Content-Type: application/json' -H 'Cookie: accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MSwidXNlcm5hbWUiOiJlbWlseXMiLCJlbWFpbCI6ImVtaWx5LmpvaG5zb25AeC5kdW1teWpzb24uY29tIiwiZmlyc3ROYW1lIjoiRW1pbHkiLCJsYXN0TmFtZSI6IkpvaG5zb24iLCJnZW5kZXIiOiJmZW1hbGUiLCJpbWFnZSI6Imh0dHBzOi8vZHVtbXlqc29uLmNvbS9pY29uL2VtaWx5cy8xMjgiLCJpYXQiOjE3ODc1MzM0NTMsImV4cCI6MTc4NzUzNzA1M30.X-dJooACnhkPTEUs1NrzZ1slJIi0Izdadi5tTa5cRWE; refreshToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MSwidXNlcm5hbWUiOiJlbWlseXMiLCJlbWFpbCI6ImVtaWx5LmpvaG5zb25AeC5kdW1teWpzb24uY29tIiwiZmlyc3ROYW1lIjoiRW1pbHkiLCJsYXN0TmFtZSI6IkpvaG5zb24iLCJnZW5kZXIiOiJmZW1hbGUiLCJpbWFnZSI6Imh0dHBzOi8vZHVtbXlqc29uLmNvbS9pY29uL2VtaWx5cy8xMjgiLCJpYXQiOjE3ODc1MzM0NTMsImV4cCI6MTc5MDEyNTQ1M30.8oSYCQwXvYJLy1BkhKNlI_IVNshiym6CzApMYB5JRUY' 'https://dummyjson.com/products?limit=5&skip=0'

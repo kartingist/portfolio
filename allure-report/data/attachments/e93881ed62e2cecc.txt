@@ -1,0 +1,31 @@
+STATUS CODE: 200
+ELAPSED: 0.591s
+HEADERS: {
+  "Content-Length": "218",
+  "Content-Type": "application/json; charset=utf-8",
+  "Date": "Mon, 24 Aug 2026 01:04:09 GMT",
+  "Etag": "W/\"da-rxOo2AsWWcrIGYs4BTVyEtajrmI\"",
+  "Nel": "{\"report_to\":\"heroku-nel\",\"response_headers\":[\"Via\"],\"max_age\":3600,\"success_fraction\":0.01,\"failure_fraction\":0.1}",
+  "Report-To": "{\"group\":\"heroku-nel\",\"endpoints\":[{\"url\":\"https://nel.heroku.com/reports?s=jIj3LNVw37AnR2jGKWuO0zYys2DzCcfJ83egCD9lYCU%3D\\u0026sid=c46efe9b-d3d2-4a0c-8c76-bfafa16c5add\\u0026ts=1787533449\"}],\"max_age\":3600}",
+  "Reporting-Endpoints": "heroku-nel=\"https://nel.heroku.com/reports?s=jIj3LNVw37AnR2jGKWuO0zYys2DzCcfJ83egCD9lYCU%3D&sid=c46efe9b-d3d2-4a0c-8c76-bfafa16c5add&ts=1787533449\"",
+  "Server": "Heroku",
+  "Via": "1.1 heroku-router",
+  "X-Powered-By": "Express",
+  "Connection": "close"
+}
+
+BODY:
+{
+  "bookingid": 1078,
+  "booking": {
+    "firstname": "\u0410\u043b\u0435\u043a\u0441\u0430\u043d\u0434\u0440",
+    "lastname": "\u041f\u0443\u0448\u043a\u0438\u043d",
+    "totalprice": 107,
+    "depositpaid": true,
+    "bookingdates": {
+      "checkin": "2026-09-14",
+      "checkout": "2026-09-19"
+    },
+    "additionalneeds": "Sea View"
+  }
+}

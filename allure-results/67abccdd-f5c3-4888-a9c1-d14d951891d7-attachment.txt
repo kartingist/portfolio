@@ -1,0 +1,29 @@
+СТАТУС-КОД: 200
+ВРЕМЯ ОТКЛИКА: 0.603с
+ЗАГОЛОВКИ ОТВЕТА:
+{
+  "Content-Length": "201",
+  "Content-Type": "application/json; charset=utf-8",
+  "Date": "Mon, 24 Aug 2026 01:26:53 GMT",
+  "Etag": "W/\"c9-wDYcIT32FcQE7WyRooT89umMg4w\"",
+  "Nel": "{\"report_to\":\"heroku-nel\",\"response_headers\":[\"Via\"],\"max_age\":3600,\"success_fraction\":0.01,\"failure_fraction\":0.1}",
+  "Report-To": "{\"group\":\"heroku-nel\",\"endpoints\":[{\"url\":\"https://nel.heroku.com/reports?s=%2FhJPzLQvV3Sx5XoXjh%2BxuD12JBV6NZ3PhViXFWHAel8%3D\\u0026sid=c46efe9b-d3d2-4a0c-8c76-bfafa16c5add\\u0026ts=1787534813\"}],\"max_age\":3600}",
+  "Reporting-Endpoints": "heroku-nel=\"https://nel.heroku.com/reports?s=%2FhJPzLQvV3Sx5XoXjh%2BxuD12JBV6NZ3PhViXFWHAel8%3D&sid=c46efe9b-d3d2-4a0c-8c76-bfafa16c5add&ts=1787534813\"",
+  "Server": "Heroku",
+  "Via": "1.1 heroku-router",
+  "X-Powered-By": "Express",
+  "Connection": "close"
+}
+
+ТЕЛО ОТВЕТА:
+{
+  "firstname": "Епифан",
+  "lastname": "Исаева",
+  "totalprice": 1228,
+  "depositpaid": true,
+  "bookingdates": {
+    "checkin": "2026-08-31",
+    "checkout": "2026-09-05"
+  },
+  "additionalneeds": "Поздний выезд"
+}

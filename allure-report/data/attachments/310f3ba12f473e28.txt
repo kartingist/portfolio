@@ -1,0 +1,10 @@
+INFO     backend.api_clients.base_client:base_client.py:94 Sending [POST] request to: https://restful-booker.herokuapp.com/auth
+INFO     backend.api_clients.base_client:base_client.py:108 Received status code: 200 for [POST] https://restful-booker.herokuapp.com/auth
+INFO     backend.api_clients.base_client:base_client.py:94 Sending [POST] request to: https://restful-booker.herokuapp.com/booking
+INFO     backend.api_clients.base_client:base_client.py:108 Received status code: 200 for [POST] https://restful-booker.herokuapp.com/booking
+INFO     backend.conftest:conftest.py:52 Created setup booking #1056
+INFO     backend.api_clients.base_client:base_client.py:94 Sending [GET] request to: https://restful-booker.herokuapp.com/booking/1056
+INFO     backend.api_clients.base_client:base_client.py:108 Received status code: 200 for [GET] https://restful-booker.herokuapp.com/booking/1056
+INFO     backend.api_clients.base_client:base_client.py:94 Sending [DELETE] request to: https://restful-booker.herokuapp.com/booking/1056
+INFO     backend.api_clients.base_client:base_client.py:108 Received status code: 201 for [DELETE] https://restful-booker.herokuapp.com/booking/1056
+INFO     backend.conftest:conftest.py:59 Cleaned up booking #1056 with status 201

@@ -1,0 +1,17 @@
+METHOD: PUT
+URL: https://restful-booker.herokuapp.com/booking/1079
+HEADERS: {
+  "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) QA-Automation-Portfolio/1.0",
+  "Accept-Encoding": "gzip, deflate, br, zstd",
+  "Accept": "application/json",
+  "Connection": "close",
+  "Content-Type": "application/json",
+  "Cookie": "token=aa8746317b5be38",
+  "Content-Length": "399"
+}
+
+BODY:
+{"firstname": "\u041e\u0431\u043d\u043e\u0432\u043b\u0435\u043d\u043d\u043e\u0435\u0418\u043c\u044f", "lastname": "\u041e\u0431\u043d\u043e\u0432\u043b\u0435\u043d\u043d\u0430\u044f\u0424\u0430\u043c\u0438\u043b\u0438\u044f", "totalprice": 9999, "depositpaid": false, "bookingdates": {"checkin": "2026-08-31", "checkout": "2026-09-05"}, "additionalneeds": "VIP \u0421\u0435\u0440\u0432\u0438\u0441"}
+
+CURL:
+curl -X PUT -H 'User-Agent: Mozilla/5.0 (X11; Linux x86_64) QA-Automation-Portfolio/1.0' -H 'Accept-Encoding: gzip, deflate, br, zstd' -H 'Accept: application/json' -H 'Connection: close' -H 'Content-Type: application/json' -H 'Cookie: token=aa8746317b5be38' -H 'Content-Length: 399' -d '{"firstname": "\u041e\u0431\u043d\u043e\u0432\u043b\u0435\u043d\u043d\u043e\u0435\u0418\u043c\u044f", "lastname": "\u041e\u0431\u043d\u043e\u0432\u043b\u0435\u043d\u043d\u0430\u044f\u0424\u0430\u043c\u0438\u043b\u0438\u044f", "totalprice": 9999, "depositpaid": false, "bookingdates": {"checkin": "2026-08-31", "checkout": "2026-09-05"}, "additionalneeds": "VIP \u0421\u0435\u0440\u0432\u0438\u0441"}' https://restful-booker.herokuapp.com/booking/1079

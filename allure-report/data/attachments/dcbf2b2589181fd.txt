@@ -1,0 +1,2 @@
+INFO     backend.api_clients.base_client:base_client.py:94 Sending [PATCH] request to: https://jsonplaceholder.typicode.com/posts/1
+INFO     backend.api_clients.base_client:base_client.py:108 Received status code: 200 for [PATCH] https://jsonplaceholder.typicode.com/posts/1

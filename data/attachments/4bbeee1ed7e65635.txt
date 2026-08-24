@@ -1,0 +1,58 @@
+СТАТУС-КОД: 201
+ВРЕМЯ ОТКЛИКА: 0.221с
+ЗАГОЛОВКИ ОТВЕТА:
+{
+  "Date": "Mon, 24 Aug 2026 01:26:56 GMT",
+  "Content-Type": "application/json; charset=utf-8",
+  "Content-Length": "569",
+  "Connection": "close",
+  "access-control-allow-credentials": "true",
+  "etag": "W/\"239-mB9t8AO9SgijsxaT4s86rCnYcAs\"",
+  "strict-transport-security": "max-age=15552000; includeSubDomains",
+  "vary": "Origin, Accept-Encoding",
+  "x-content-type-options": "nosniff",
+  "x-dns-prefetch-control": "off",
+  "x-download-options": "noopen",
+  "x-frame-options": "SAMEORIGIN",
+  "x-ratelimit-limit": "100",
+  "x-ratelimit-remaining": "99",
+  "x-ratelimit-reset": "1787534824",
+  "x-xss-protection": "1; mode=block",
+  "cf-cache-status": "DYNAMIC",
+  "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+  "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=aYn8KINhyjdyKXWzYi5X%2BRi%2FZhfvoq0u4Qkeok39g31htSbcJcrG2bO5JMqYNKMPBP6aN7H1RctfsDbmJyXWAZM1LgoPMcVyjjqOB3TmMovxt0QQ9qMSC8mO%2F3%2F%2FEgkA\"}]}",
+  "Server": "cloudflare",
+  "CF-RAY": "a2fe92589a48d2a1-FRA"
+}
+
+ТЕЛО ОТВЕТА:
+{
+  "id": 209,
+  "products": [
+    {
+      "id": 1,
+      "title": "Essence Mascara Lash Princess",
+      "price": 9.99,
+      "quantity": 2,
+      "total": 19.98,
+      "discountPercentage": 10.48,
+      "discountedPrice": 18,
+      "thumbnail": "https://cdn.dummyjson.com/product-images/beauty/essence-mascara-lash-princess/thumbnail.webp"
+    },
+    {
+      "id": 50,
+      "title": "Black Whisk",
+      "price": 9.99,
+      "quantity": 1,
+      "total": 9.99,
+      "discountPercentage": 10.24,
+      "discountedPrice": 9,
+      "thumbnail": "https://cdn.dummyjson.com/product-images/kitchen-accessories/black-whisk/thumbnail.webp"
+    }
+  ],
+  "total": 29.97,
+  "discountedTotal": 27,
+  "userId": 1,
+  "totalProducts": 2,
+  "totalQuantity": 3
+}

@@ -1,0 +1,2 @@
+INFO     backend.api_clients.base_client:base_client.py:94 Sending [GET] request to: https://jsonplaceholder.typicode.com/users/9999
+INFO     backend.api_clients.base_client:base_client.py:108 Received status code: 404 for [GET] https://jsonplaceholder.typicode.com/users/9999

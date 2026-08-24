@@ -1,0 +1,17 @@
+МЕТОД: POST
+URL: https://restful-booker.herokuapp.com/booking
+ЗАГОЛОВКИ:
+{
+  "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) QA-Automation-Portfolio/1.0",
+  "Accept-Encoding": "gzip, deflate, br, zstd",
+  "Accept": "application/json",
+  "Connection": "close",
+  "Content-Type": "application/json",
+  "Content-Length": "262"
+}
+
+ТЕЛО ЗАПРОСА:
+{"firstname": "Jean-Luc", "lastname": "Picard-O'Connor", "totalprice": 847, "depositpaid": false, "bookingdates": {"checkin": "2026-09-21", "checkout": "2026-09-26"}, "additionalneeds": "\u041f\u043e\u0437\u0434\u043d\u0438\u0439 \u0432\u044b\u0435\u0437\u0434"}
+
+ВОСПРОИЗВЕДЕНИЕ (cURL):
+curl -H 'User-Agent: Mozilla/5.0 (X11; Linux x86_64) QA-Automation-Portfolio/1.0' -H 'Accept-Encoding: gzip, deflate, br, zstd' -H 'Accept: application/json' -H 'Connection: close' -H 'Content-Type: application/json' -H 'Content-Length: 262' -d '{"firstname": "Jean-Luc", "lastname": "Picard-O'"'"'Connor", "totalprice": 847, "depositpaid": false, "bookingdates": {"checkin": "2026-09-21", "checkout": "2026-09-26"}, "additionalneeds": "\u041f\u043e\u0437\u0434\u043d\u0438\u0439 \u0432\u044b\u0435\u0437\u0434"}' https://restful-booker.herokuapp.com/booking

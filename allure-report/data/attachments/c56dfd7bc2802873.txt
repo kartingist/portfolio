@@ -1,0 +1,40 @@
+STATUS CODE: 200
+ELAPSED: 0.282s
+HEADERS: {
+  "Date": "Mon, 24 Aug 2026 01:04:08 GMT",
+  "Content-Type": "application/json; charset=utf-8",
+  "Transfer-Encoding": "chunked",
+  "Connection": "close",
+  "access-control-allow-credentials": "true",
+  "etag": "W/\"3a2-HNBYS29C4QG/ViUpigc0R5crcUU\"",
+  "Set-Cookie": "accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MSwidXNlcm5hbWUiOiJlbWlseXMiLCJlbWFpbCI6ImVtaWx5LmpvaG5zb25AeC5kdW1teWpzb24uY29tIiwiZmlyc3ROYW1lIjoiRW1pbHkiLCJsYXN0TmFtZSI6IkpvaG5zb24iLCJnZW5kZXIiOiJmZW1hbGUiLCJpbWFnZSI6Imh0dHBzOi8vZHVtbXlqc29uLmNvbS9pY29uL2VtaWx5cy8xMjgiLCJpYXQiOjE3ODc1MzM0NDgsImV4cCI6MTc4NzUzNzA0OH0.YBDUHbxO0x5cEUVAJP3MxSK_5N_5XBq4Q9skwIz2grs; Max-Age=3600; Path=/; Expires=Mon, 24 Aug 2026 02:04:08 GMT; HttpOnly; Secure, refreshToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MSwidXNlcm5hbWUiOiJlbWlseXMiLCJlbWFpbCI6ImVtaWx5LmpvaG5zb25AeC5kdW1teWpzb24uY29tIiwiZmlyc3ROYW1lIjoiRW1pbHkiLCJsYXN0TmFtZSI6IkpvaG5zb24iLCJnZW5kZXIiOiJmZW1hbGUiLCJpbWFnZSI6Imh0dHBzOi8vZHVtbXlqc29uLmNvbS9pY29uL2VtaWx5cy8xMjgiLCJpYXQiOjE3ODc1MzM0NDgsImV4cCI6MTc5MDEyNTQ0OH0.SuMtX5nXiVy8jMbgue-B7vrbNCIhp3-Vt9I2vmmBBVc; Max-Age=3600; Path=/; Expires=Mon, 24 Aug 2026 02:04:08 GMT; HttpOnly; Secure",
+  "strict-transport-security": "max-age=15552000; includeSubDomains",
+  "vary": "Origin, Accept-Encoding",
+  "x-content-type-options": "nosniff",
+  "x-dns-prefetch-control": "off",
+  "x-download-options": "noopen",
+  "x-frame-options": "SAMEORIGIN",
+  "x-ratelimit-limit": "100",
+  "x-ratelimit-remaining": "99",
+  "x-ratelimit-reset": "1787533454",
+  "x-xss-protection": "1; mode=block",
+  "cf-cache-status": "DYNAMIC",
+  "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+  "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=l2EAkt6CBRl4FL4F2dah4nOCqGIzug58NEFOs4WSlafjBnnXfjzy0b9Ra7pGg2X2M0Kfr1apKd%2FtY5YfzEVJp9lOLFIu7a9OxOWGTDc2YD4iGy7m8z6FyH1UWCLMM2vV\"}]}",
+  "Content-Encoding": "zstd",
+  "Server": "cloudflare",
+  "CF-RAY": "a2fe70f3c8b53638-FRA"
+}
+
+BODY:
+{
+  "accessToken": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MSwidXNlcm5hbWUiOiJlbWlseXMiLCJlbWFpbCI6ImVtaWx5LmpvaG5zb25AeC5kdW1teWpzb24uY29tIiwiZmlyc3ROYW1lIjoiRW1pbHkiLCJsYXN0TmFtZSI6IkpvaG5zb24iLCJnZW5kZXIiOiJmZW1hbGUiLCJpbWFnZSI6Imh0dHBzOi8vZHVtbXlqc29uLmNvbS9pY29uL2VtaWx5cy8xMjgiLCJpYXQiOjE3ODc1MzM0NDgsImV4cCI6MTc4NzUzNzA0OH0.YBDUHbxO0x5cEUVAJP3MxSK_5N_5XBq4Q9skwIz2grs",
+  "refreshToken": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MSwidXNlcm5hbWUiOiJlbWlseXMiLCJlbWFpbCI6ImVtaWx5LmpvaG5zb25AeC5kdW1teWpzb24uY29tIiwiZmlyc3ROYW1lIjoiRW1pbHkiLCJsYXN0TmFtZSI6IkpvaG5zb24iLCJnZW5kZXIiOiJmZW1hbGUiLCJpbWFnZSI6Imh0dHBzOi8vZHVtbXlqc29uLmNvbS9pY29uL2VtaWx5cy8xMjgiLCJpYXQiOjE3ODc1MzM0NDgsImV4cCI6MTc5MDEyNTQ0OH0.SuMtX5nXiVy8jMbgue-B7vrbNCIhp3-Vt9I2vmmBBVc",
+  "id": 1,
+  "username": "emilys",
+  "email": "emily.johnson@x.dummyjson.com",
+  "firstName": "Emily",
+  "lastName": "Johnson",
+  "gender": "female",
+  "image": "https://dummyjson.com/icon/emilys/128"
+}

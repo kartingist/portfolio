@@ -1,0 +1,16 @@
+METHOD: POST
+URL: https://jsonplaceholder.typicode.com/posts
+HEADERS: {
+  "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) QA-Automation-Portfolio/1.0",
+  "Accept-Encoding": "gzip, deflate, br, zstd",
+  "Accept": "application/json",
+  "Connection": "close",
+  "Content-Type": "application/json; charset=UTF-8",
+  "Content-Length": "188"
+}
+
+BODY:
+{"title": "Quickly from north owner explain.", "body": "Office across clearly step eight. Hospital wonder official allow. Artist machine color. Attention drop perhaps total.", "userId": 1}
+
+CURL:
+curl -H 'User-Agent: Mozilla/5.0 (X11; Linux x86_64) QA-Automation-Portfolio/1.0' -H 'Accept-Encoding: gzip, deflate, br, zstd' -H 'Accept: application/json' -H 'Connection: close' -H 'Content-Type: application/json; charset=UTF-8' -H 'Content-Length: 188' -d '{"title": "Quickly from north owner explain.", "body": "Office across clearly step eight. Hospital wonder official allow. Artist machine color. Attention drop perhaps total.", "userId": 1}' https://jsonplaceholder.typicode.com/posts

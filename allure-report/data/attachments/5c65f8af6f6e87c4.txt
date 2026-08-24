@@ -1,0 +1,2 @@
+INFO     backend.api_clients.base_client:base_client.py:94 Sending [GET] request to: https://jsonplaceholder.typicode.com/todos
+INFO     backend.api_clients.base_client:base_client.py:108 Received status code: 200 for [GET] https://jsonplaceholder.typicode.com/todos

@@ -1,0 +1,14 @@
+METHOD: GET
+URL: https://restful-booker.herokuapp.com/booking/1094
+HEADERS: {
+  "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) QA-Automation-Portfolio/1.0",
+  "Accept-Encoding": "gzip, deflate, br, zstd",
+  "Accept": "application/xml",
+  "Connection": "close"
+}
+
+BODY:
+
+
+CURL:
+curl -H 'User-Agent: Mozilla/5.0 (X11; Linux x86_64) QA-Automation-Portfolio/1.0' -H 'Accept-Encoding: gzip, deflate, br, zstd' -H 'Accept: application/xml' -H 'Connection: close' https://restful-booker.herokuapp.com/booking/1094

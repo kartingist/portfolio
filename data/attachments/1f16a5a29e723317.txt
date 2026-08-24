@@ -1,0 +1,18 @@
+МЕТОД: PATCH
+URL: https://restful-booker.herokuapp.com/booking/3007
+ЗАГОЛОВКИ:
+{
+  "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) QA-Automation-Portfolio/1.0",
+  "Accept-Encoding": "gzip, deflate, br, zstd",
+  "Accept": "application/json",
+  "Connection": "close",
+  "Content-Type": "application/json",
+  "Cookie": "token=05968c42ccd100f",
+  "Content-Length": "108"
+}
+
+ТЕЛО ЗАПРОСА:
+{"firstname": "\u041f\u0430\u0442\u0447\u0435\u043d\u043d\u043e\u0435\u0418\u043c\u044f", "totalprice": 450}
+
+ВОСПРОИЗВЕДЕНИЕ (cURL):
+curl -X PATCH -H 'User-Agent: Mozilla/5.0 (X11; Linux x86_64) QA-Automation-Portfolio/1.0' -H 'Accept-Encoding: gzip, deflate, br, zstd' -H 'Accept: application/json' -H 'Connection: close' -H 'Content-Type: application/json' -H 'Cookie: token=05968c42ccd100f' -H 'Content-Length: 108' -d '{"firstname": "\u041f\u0430\u0442\u0447\u0435\u043d\u043d\u043e\u0435\u0418\u043c\u044f", "totalprice": 450}' https://restful-booker.herokuapp.com/booking/3007

@@ -1,0 +1,17 @@
+METHOD: DELETE
+URL: https://restful-booker.herokuapp.com/booking/1085
+HEADERS: {
+  "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) QA-Automation-Portfolio/1.0",
+  "Accept-Encoding": "gzip, deflate, br, zstd",
+  "Accept": "application/json",
+  "Connection": "close",
+  "Content-Type": "application/json",
+  "Cookie": "token=e1fe6b8d44ec514",
+  "Content-Length": "0"
+}
+
+BODY:
+
+
+CURL:
+curl -X DELETE -H 'User-Agent: Mozilla/5.0 (X11; Linux x86_64) QA-Automation-Portfolio/1.0' -H 'Accept-Encoding: gzip, deflate, br, zstd' -H 'Accept: application/json' -H 'Connection: close' -H 'Content-Type: application/json' -H 'Cookie: token=e1fe6b8d44ec514' -H 'Content-Length: 0' https://restful-booker.herokuapp.com/booking/1085

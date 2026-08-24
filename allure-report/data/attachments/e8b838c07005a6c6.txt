@@ -1,0 +1,16 @@
+METHOD: POST
+URL: https://jsonplaceholder.typicode.com/users
+HEADERS: {
+  "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) QA-Automation-Portfolio/1.0",
+  "Accept-Encoding": "gzip, deflate, br, zstd",
+  "Accept": "application/json",
+  "Connection": "close",
+  "Content-Type": "application/json; charset=UTF-8",
+  "Content-Length": "138"
+}
+
+BODY:
+{"name": "Monica Paul", "username": "jwalker", "email": "chaynes@example.com", "phone": "+1-681-429-3644x49305", "website": "delgado.com"}
+
+CURL:
+curl -H 'User-Agent: Mozilla/5.0 (X11; Linux x86_64) QA-Automation-Portfolio/1.0' -H 'Accept-Encoding: gzip, deflate, br, zstd' -H 'Accept: application/json' -H 'Connection: close' -H 'Content-Type: application/json; charset=UTF-8' -H 'Content-Length: 138' -d '{"name": "Monica Paul", "username": "jwalker", "email": "chaynes@example.com", "phone": "+1-681-429-3644x49305", "website": "delgado.com"}' https://jsonplaceholder.typicode.com/users

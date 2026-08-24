@@ -1,0 +1,16 @@
+METHOD: POST
+URL: https://restful-booker.herokuapp.com/booking
+HEADERS: {
+  "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) QA-Automation-Portfolio/1.0",
+  "Accept-Encoding": "gzip, deflate, br, zstd",
+  "Accept": "application/json",
+  "Connection": "close",
+  "Content-Type": "application/json",
+  "Content-Length": "191"
+}
+
+BODY:
+{"firstname": "Patrick", "lastname": "Williams", "totalprice": 1227, "depositpaid": false, "bookingdates": {"checkin": "2026-09-16", "checkout": "2026-09-21"}, "additionalneeds": "Breakfast"}
+
+CURL:
+curl -H 'User-Agent: Mozilla/5.0 (X11; Linux x86_64) QA-Automation-Portfolio/1.0' -H 'Accept-Encoding: gzip, deflate, br, zstd' -H 'Accept: application/json' -H 'Connection: close' -H 'Content-Type: application/json' -H 'Content-Length: 191' -d '{"firstname": "Patrick", "lastname": "Williams", "totalprice": 1227, "depositpaid": false, "bookingdates": {"checkin": "2026-09-16", "checkout": "2026-09-21"}, "additionalneeds": "Breakfast"}' https://restful-booker.herokuapp.com/booking
