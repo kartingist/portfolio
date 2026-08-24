@@ -1,0 +1,12 @@
+[
+  {
+    "name": "Дефекты продукта (Product defects)",
+    "matchedStatuses": ["failed"],
+    "messageRegex": ".*"
+  },
+  {
+    "name": "Ошибки инфраструктуры и тестов (Test defects)",
+    "matchedStatuses": ["broken"],
+    "messageRegex": ".*"
+  }
+]

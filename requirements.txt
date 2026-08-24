@@ -1,0 +1,21 @@
+# Ядро тестирования и тест-раннер
+pytest>=8.3.0
+pytest-xdist>=3.6.0
+pytest-sugar>=1.0.0
+allure-pytest>=2.13.5
+python-dotenv>=1.0.1
+pydantic[email]>=2.8.0
+email-validator>=2.2.0
+faker>=30.0.0
+
+# HTTP-клиенты и работа с API
+requests>=2.32.3
+curlify>=2.2.1
+
+# Автоматизация пользовательского интерфейса (UI)
+playwright>=1.47.0
+selenium>=4.25.0
+webdriver-manager>=4.0.2
+
+# Нагрузочное и производительное тестирование
+locust>=2.31.0
